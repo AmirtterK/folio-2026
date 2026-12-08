@@ -72,9 +72,8 @@
   {
     "title": "Arduino Tank",
     "description": "Arduino Nano-Powered Tank with App Controller.",
-    "githubApp": "https://github.com/AmirtterK/Tank-Controller",
-    "githubSketch": "https://github.com/AmirtterK/Arduino-Tank",
-    "android": "https://github.com/AmirtterK/Tank-Controller/releases/download/v1.0.0/williams.apk",
+    "github": "https://github.com/AmirtterK/williams",
+    "android": "https://github.com/AmirtterK/williams/releases/download/v1.0.0/Williams.apk",
     "image": "/projects/tank.jpg",
     "tech": ["Flutter", "Arduino"]
   }
